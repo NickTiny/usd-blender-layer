@@ -73,8 +73,6 @@ def get_matching_prims(source_stage:Usd.Stage, blender_prims:List[Usd.Prim]) -> 
     return matched_blender_prims    
 
 
-
-
 def override_prim_if_different_transform(blender_prim:Usd.Prim, source_prim:Usd.Prim, override_stage:Usd.Stage) -> None:
     """Override the transform of a prim in the override stage if it differs from the source stage.
 
@@ -83,6 +81,8 @@ def override_prim_if_different_transform(blender_prim:Usd.Prim, source_prim:Usd.
         source_prim (Usd.Prim): The source prim to compare against.
         override_stage (Usd.Stage): The override stage to apply changes to.
     """
+    # TODO Handle in a more generic way and support other attributes
+    # This is good for demo purposes, but not a general solution
 
     if blender_prim.HasAttribute("xformOp:translate"):
         local_transforms = UsdGeom.Xformable(blender_prim).GetTranslateOp().Get()
