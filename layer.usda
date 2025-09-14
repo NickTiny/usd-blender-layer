@@ -1,0 +1,35 @@
+#usda 1.0
+(
+    subLayers = [
+        @source.usda@
+    ]
+)
+
+over "World"
+{
+    over "cube_01"
+    {
+        over "Cube"
+        {
+            double3 xformOp:rotateXYZ = (-13.201674461364746, -1.8541280031204224, 35.27915573120117)
+            double3 xformOp:scale = (0.9999999403953552, 1, 1)
+        }
+    }
+
+    over "cube_02"
+    {
+        over "Cube"
+        {
+            double3 xformOp:translate = (42.88044738769531, -45.609039306640625, -1.0498417615890503)
+        }
+    }
+
+    over "cube_03"
+    {
+        over "Cube"
+        {
+            double3 xformOp:scale = (0.6813561916351318, 0.6813561916351318, 0.6813561916351318)
+        }
+    }
+}
+

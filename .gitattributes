@@ -1,0 +1,2 @@
+test.blend filter=lfs diff=lfs merge=lfs -text
+blender-usd-metadata-5.0.0-alpha.zip filter=lfs diff=lfs merge=lfs -text

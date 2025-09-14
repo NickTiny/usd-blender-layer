@@ -1,0 +1,134 @@
+#usda 1.0
+(
+    defaultPrim = "root"
+    doc = "Blender v5.0.0 Alpha"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "root" (
+    customData = {
+        dictionary Blender = {
+            bool generated = 1
+        }
+    }
+)
+{
+    def Xform "World"
+    {
+        custom string userProperties:blender:object_name = "World"
+        custom string userProperties:usd_prim_path = "/World"
+
+        def Xform "cube_01"
+        {
+            custom string userProperties:blender:object_name = "cube_01"
+            custom string userProperties:usd_prim_path = "/World/cube_01"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (-75, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Xform "Cube"
+            {
+                custom string userProperties:blender:object_name = "Cube"
+                float3 xformOp:rotateXYZ = (-13.201674, -1.854128, 35.279156)
+                float3 xformOp:scale = (0.99999994, 1, 1)
+                double3 xformOp:translate = (0, 50, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "Cube_007" (
+                    active = true
+                )
+                {
+                    float3[] extent = [(-50, -50, -50), (50, 50, 50)]
+                    int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                    int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 0, 6, 5, 1, 4, 7, 3, 2, 0, 3, 7, 6, 4, 2, 1, 5]
+                    normal3f[] normals = [(0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0)] (
+                        interpolation = "faceVarying"
+                    )
+                    point3f[] points = [(50, 50, 50), (-50, 50, 50), (-50, -50, 50), (50, -50, 50), (-50, -50, -50), (-50, 50, -50), (50, 50, -50), (50, -50, -50)]
+                    uniform token subdivisionScheme = "none"
+                    custom string userProperties:blender:data_name = "Cube.007"
+                    custom string userProperties:usd_prim_path = "/World/cube_01/Cube"
+                }
+            }
+        }
+
+        def Xform "cube_02"
+        {
+            custom string userProperties:blender:object_name = "cube_02"
+            custom string userProperties:usd_prim_path = "/World/cube_02"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (75, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Xform "Cube_001"
+            {
+                custom string userProperties:blender:object_name = "Cube.001"
+                float3 xformOp:rotateXYZ = (0, -0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (42.88044738769531, -45.609039306640625, -1.0498417615890503)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "Cube_008" (
+                    active = true
+                )
+                {
+                    float3[] extent = [(-50, -50, -50), (50, 50, 50)]
+                    int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                    int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 0, 6, 5, 1, 4, 7, 3, 2, 0, 3, 7, 6, 4, 2, 1, 5]
+                    normal3f[] normals = [(0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0)] (
+                        interpolation = "faceVarying"
+                    )
+                    point3f[] points = [(50, 50, 50), (-50, 50, 50), (-50, -50, 50), (50, -50, 50), (-50, -50, -50), (-50, 50, -50), (50, 50, -50), (50, -50, -50)]
+                    uniform token subdivisionScheme = "none"
+                    custom string userProperties:blender:data_name = "Cube.008"
+                    custom string userProperties:usd_prim_path = "/World/cube_02/Cube"
+                }
+            }
+        }
+
+        def Xform "cube_03"
+        {
+            custom string userProperties:blender:object_name = "cube_03"
+            custom string userProperties:usd_prim_path = "/World/cube_03"
+            float3 xformOp:rotateXYZ = (0, -0, 0)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 100, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+            def Xform "Cube_002"
+            {
+                custom string userProperties:blender:object_name = "Cube.002"
+                float3 xformOp:rotateXYZ = (0, -0, 0)
+                float3 xformOp:scale = (0.6813562, 0.6813562, 0.6813562)
+                double3 xformOp:translate = (0, 50, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "Cube_009" (
+                    active = true
+                )
+                {
+                    float3[] extent = [(-50, -50, -50), (50, 50, 50)]
+                    int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                    int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 0, 6, 5, 1, 4, 7, 3, 2, 0, 3, 7, 6, 4, 2, 1, 5]
+                    normal3f[] normals = [(0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0)] (
+                        interpolation = "faceVarying"
+                    )
+                    point3f[] points = [(50, 50, 50), (-50, 50, 50), (-50, -50, 50), (50, -50, 50), (-50, -50, -50), (-50, 50, -50), (50, 50, -50), (50, -50, -50)]
+                    uniform token subdivisionScheme = "none"
+                    custom string userProperties:blender:data_name = "Cube.009"
+                    custom string userProperties:usd_prim_path = "/World/cube_03/Cube"
+                }
+            }
+        }
+    }
+
+    def DomeLight "env_light"
+    {
+        float inputs:intensity = 1
+        asset inputs:texture:file = @./textures/color_0C0C0C.exr@
+    }
+}
+
